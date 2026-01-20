@@ -1,0 +1,2 @@
+# DbOperationsWithEFcore
+EFcore
